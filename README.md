@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**MFarag0/MFarag0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mohamed, a recent computer engineering graduate.
 
-Here are some ideas to get you started:
+Currently pursing full-stack development and getting into AI/ML engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like building and working on projects in my free time, in a way that allows me to learn more and apply the skills to build something even bigger.
+
+### Tech Stack
+
+- Python, Java, C++
+- React, Flutter, Tailwind, FastAPI, Node.js, MongoDB
+- OpenCV, PyTorch
+
+### Links
+
+- LinkedIn: https://linkedin.com/in/moh-farag
+- Contact: mowalid.0103@gmail.com
+
+
+
