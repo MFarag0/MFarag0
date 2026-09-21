@@ -9,7 +9,7 @@ I like building and working on projects in my free time, in a way that allows me
 ### Tech Stack
 
 - Python, Java, C++
-- React, Flutter, Tailwind, FastAPI, Node.js, MongoDB
+- React, Flutter, Tailwind CSS, FastAPI, Node.js, MongoDB
 - OpenCV, PyTorch
 
 ### Links
