@@ -2,7 +2,7 @@ Hi there 👋
 
 I'm Mohamed, a recent computer engineering graduate.
 
-Currently pursing full-stack development and getting into AI/ML engineering.
+Currently pursing full-stack development and AI engineering.
 
 I like building and working on projects in my free time, in a way that allows me to learn more and apply the skills to build something even bigger.
 
