@@ -10,7 +10,7 @@ I like building and working on projects in my free time, in a way that allows me
 
 - Python, Java, C++
 - React, Flutter, Tailwind CSS, FastAPI, Node.js
-- PostgreSQL, NoSQL
+- PostgreSQL, MongoDB
 - OpenCV, PyTorch
 
 ### Links
